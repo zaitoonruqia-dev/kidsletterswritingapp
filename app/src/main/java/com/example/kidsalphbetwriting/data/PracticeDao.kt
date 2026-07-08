@@ -1,4 +1,4 @@
-package com.example.kidsalphbetwriting.data
+package com.ruqiazaitoon.kidsalphbetwriting.data
 
 import androidx.room.Dao
 import androidx.room.Insert

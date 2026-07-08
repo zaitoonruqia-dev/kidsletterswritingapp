@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">kidsalphbetwriting</string>
+    <string name="app_name">Alphabet Studio</string>
+    <string name="admob_app_id">ca-app-pub-4190306648899689~2630180105</string>
+    <string name="admob_interstitial_letter_complete">ca-app-pub-4190306648899689/3751690087</string>
 </resources>

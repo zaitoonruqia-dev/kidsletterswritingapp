@@ -5,6 +5,11 @@
     <color name="purple_700">#FF3700B3</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
+    <color name="alphabet_sky">#FF4D96FF</color>
+    <color name="alphabet_sunshine">#FFFFD166</color>
+    <color name="alphabet_coral">#FFFF6B6B</color>
+    <color name="alphabet_mint">#FF6BCB77</color>
+    <color name="alphabet_ink">#FF263238</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>

@@ -1,10 +1,10 @@
-package com.example.kidsalphbetwriting.viewmodel
+package com.ruqiazaitoon.kidsalphbetwriting.viewmodel
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.kidsalphbetwriting.data.AppDatabase
-import com.example.kidsalphbetwriting.data.PracticeRecord
+import com.ruqiazaitoon.kidsalphbetwriting.data.AppDatabase
+import com.ruqiazaitoon.kidsalphbetwriting.data.PracticeRecord
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
 

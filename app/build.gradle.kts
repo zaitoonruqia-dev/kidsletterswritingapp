@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.kidsalphbetwriting"
+    namespace = "com.ruqiazaitoon.kidsalphbetwriting"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.kidsalphbetwriting"
+        applicationId = "com.ruqiazaitoon.kidsalphbetwriting"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
@@ -59,6 +59,7 @@ dependencies {
     implementation(libs.androidx.material3)
     implementation(libs.material)
     implementation(libs.androidx.navigation.compose)
+    implementation(libs.play.services.ads)
     
     // Room
     implementation(libs.androidx.room.runtime)

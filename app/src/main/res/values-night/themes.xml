@@ -1,14 +1,11 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
     <style name="Theme.Kidsalphbetwriting" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Primary brand color. -->
-        <item name="colorPrimary">@color/purple_200</item>
-        <item name="colorOnPrimary">@color/black</item>
-        <!-- Secondary brand color. -->
-        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorPrimary">@color/alphabet_sky</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/alphabet_sunshine</item>
         <item name="colorOnSecondary">@color/black</item>
-        <!-- Status bar color. -->
-        <item name="android:statusBarColor">?attr/colorPrimary</item>
-        <!-- Customize your theme here. -->
+        <item name="colorTertiary">@color/alphabet_coral</item>
+        <item name="android:statusBarColor">@color/alphabet_ink</item>
+        <item name="android:navigationBarColor">@color/alphabet_ink</item>
     </style>
 </resources>

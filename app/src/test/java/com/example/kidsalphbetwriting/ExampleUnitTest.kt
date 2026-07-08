@@ -1,4 +1,4 @@
-package com.example.kidsalphbetwriting
+package com.ruqiazaitoon.kidsalphbetwriting
 
 import org.junit.Test
 
